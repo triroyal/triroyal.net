@@ -43,7 +43,19 @@ export async function onRequest(context) {
   const response = await next()
 
   // Static files (js, css, images, sitemap.xml, robots.txt) pass through.
-  if (/\.[a-z0-9]+$/i.test(path)) return response
+  // A missing file comes back as index.html (the SPA fallback), which tools
+  // fetching /llms.txt or /.well-known/*.json read as a broken file. Send a
+  // plain 404 for those instead.
+  if (/\.[a-z0-9]+$/i.test(path)) {
+    const type = response.headers.get("Content-Type") || ""
+    if (type.includes("text/html") && !/\.html?$/i.test(path)) {
+      return new Response("Not found\n", {
+        status: 404,
+        headers: { "Content-Type": "text/plain; charset=utf-8" },
+      })
+    }
+    return response
+  }
 
   if (!ROUTES.has(path)) {
     return new Response(response.body, {

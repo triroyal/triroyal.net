@@ -1,0 +1,20 @@
+# PT Triroyal Timurraya
+
+> Civil and mechanical construction contractor for palm oil mills (Pabrik Kelapa Sawit, PKS) in Indonesia, founded in Medan, North Sumatra in 1994. Work ranges from fabricating and installing sterilizers, water treatment systems, storage tanks and bulking stations to building complete palm oil mills, including design-build.
+
+The website is in Indonesian.
+
+## Pages
+
+- [Beranda (home)](https://www.triroyal.net/): who we are and what we build
+- [Tentang kami (about)](https://www.triroyal.net/about): company history since 1994
+- [Pekerjaan (services)](https://www.triroyal.net/services): sterilizers, water treatment, storage tanks, bulking stations, new mills, design-build
+- [Daftar proyek (projects)](https://www.triroyal.net/projects): past projects by year, client and location
+- [Hubungi kami (contact)](https://www.triroyal.net/contact): contact form
+
+## Contact
+
+- Address: Jln. Pulau Sangir Talaud I No. 8, Kawasan Industri Modern IV, Deli Serdang, Sumatera Utara 20374, Indonesia
+- Phone: +62 852-7791-8325, +62 831-9889-0246
+- Email: mail@triroyal.net
+- Hours: Monday to Friday 08:30-16:30, Saturday 08:30-13:00 (WIB)

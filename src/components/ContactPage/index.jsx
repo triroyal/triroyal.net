@@ -7,6 +7,7 @@ const ContactPage = () => (
     <div className="has-text-centered pb-4">
       <AppImage
         name="contact"
+        priority
         className="responsive"
         alt="Tim PT Triroyal Timurraya"
       />

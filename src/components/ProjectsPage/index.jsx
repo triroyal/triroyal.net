@@ -43,6 +43,7 @@ const ProjectsPage = () => {
       <div className="pb-4">
         <AppImage
           name="projects"
+          priority
           className="responsive"
           alt="Tim teknik PT Triroyal Timurraya"
         />
