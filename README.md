@@ -50,7 +50,8 @@ triroyal.net/
 ├── index.html               # Main HTML template
 ├── vite.config.js           # Vite config & path aliases (@src, @components, etc.)
 ├── .env.example             # Environment variables template
-└── package.json             # NPM dependencies & scripts
+├── package.json             # Dependencies & scripts (pnpm)
+└── pnpm-workspace.yaml      # pnpm settings (build-script allowlist)
 ```
 
 ---
@@ -72,29 +73,29 @@ Template file `.env.example` is provided in the repository root.
 ## 🚀 Quick Start (Local Development)
 
 ### Prerequisites
-- **Node.js** 18.0.0 or higher
-- **npm** 9.0.0 or higher
+- **Node.js** 22 (pinned in `.node-version`)
+- **pnpm** 12.23.0 (pinned in `package.json` → `packageManager`; run `corepack enable` once and Corepack picks the right version)
 
 ### 1. Install Dependencies
 ```bash
-npm install
+pnpm install
 ```
 
 ### 2. Start Development Server
 ```bash
-npm run dev
+pnpm dev
 ```
 Open [http://localhost:5173](http://localhost:5173) in your browser.
 
 ### 3. Build for Production
 ```bash
-npm run build
+pnpm build
 ```
 The compiled static output will be generated in `./dist`.
 
 ### 4. Preview Production Build Locally
 ```bash
-npm run preview
+pnpm preview
 ```
 
 ---
@@ -107,15 +108,15 @@ npm run preview
 3. Connect your Git repository and select project `triroyal.net`.
 4. Set build settings:
    - **Framework preset**: `Vite`
-   - **Build command**: `npm run build`
+   - **Build command**: `ppnpm build`
    - **Build output directory**: `dist`
-5. Add `RESEND_API_KEY` under **Environment Variables**.
+5. Add `RESEND_API_KEY` and `PNPM_VERSION=12.23.0` under **Environment Variables**.
 6. Click **Save and Deploy**.
 
 ### Option B: Direct Deployment via Wrangler CLI
 ```bash
-npm run build
-npx wrangler pages deploy dist --project-name=triroyal-net
+pnpm build
+pnpm dlx wrangler pages deploy dist --project-name=triroyal-net
 ```
 
 ---

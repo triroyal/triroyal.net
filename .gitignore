@@ -13,6 +13,7 @@ dist/
 logs
 *.log
 npm-debug.log*
+pnpm-debug.log*
 
 # OS & Editor files
 .DS_Store
