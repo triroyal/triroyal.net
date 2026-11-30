@@ -55,6 +55,9 @@ export async function onRequest(context) {
   // Only advertise a canonical on the real site, not on *.pages.dev previews.
   if (url.origin !== CANONICAL_ORIGIN) return response
   const withHeader = new Response(response.body, response)
-  withHeader.headers.set("Link", `<${CANONICAL_ORIGIN}${path}>; rel="canonical"`)
+  withHeader.headers.set(
+    "Link",
+    `<${CANONICAL_ORIGIN}${path}>; rel="canonical"`
+  )
   return withHeader
 }
