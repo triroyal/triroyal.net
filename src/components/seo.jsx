@@ -14,7 +14,10 @@ function SEO({ description, lang, meta, title, noindex }) {
   const { pathname } = useLocation()
   const metaDescription = description || siteMetadata.description
   const fullTitle = `${title} | ${siteMetadata.title}`
-  const url = `${siteMetadata.siteUrl}${pathname}`
+  // One URL per page: no trailing slash (matches sitemap.xml and the
+  // redirects in functions/_middleware.js).
+  const path = pathname.length > 1 ? pathname.replace(/\/+$/, "") : pathname
+  const url = `${siteMetadata.siteUrl}${path}`
   const image = `${siteMetadata.siteUrl}${siteMetadata.image}`
 
   return (
