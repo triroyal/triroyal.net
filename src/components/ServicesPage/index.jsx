@@ -6,6 +6,7 @@ const ServicesPage = () => (
     <div className="pb-4">
       <AppImage
         name="services"
+        priority
         className="responsive"
         alt="Tim teknik PT Triroyal Timurraya"
       />

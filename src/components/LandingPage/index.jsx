@@ -6,6 +6,7 @@ const LandingPage = () => (
     <div className="pb-4">
       <AppImage
         name="about"
+        priority
         className="responsive"
         alt="Tim teknik PT Triroyal Timurraya"
       />
