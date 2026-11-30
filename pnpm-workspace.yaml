@@ -1,0 +1,4 @@
+# @parcel/watcher (pulled in by sass) ships prebuilt binaries; its install script only
+# compiles from source as a fallback. No package may run build scripts.
+allowBuilds:
+  '@parcel/watcher': false

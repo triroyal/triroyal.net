@@ -4,6 +4,7 @@
   "description": "Company website for PT Triroyal Timurraya",
   "version": "0.2.0",
   "type": "module",
+  "packageManager": "pnpm@12.23.0",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
