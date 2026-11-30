@@ -4,7 +4,7 @@ import aboutImg from "@images/about.webp"
 import about800 from "@images/about-800.webp"
 import contactImg from "@images/contact.webp"
 import contact800 from "@images/contact-800.webp"
-import headerImg from "@images/header.png"
+import headerImg from "@images/header.svg"
 import projectsImg from "@images/projects.webp"
 import projects800 from "@images/projects-800.webp"
 import servicesImg from "@images/services.webp"
@@ -23,7 +23,7 @@ const banner = (src, small) => ({
 const imageMap = {
   about: banner(aboutImg, about800),
   contact: banner(contactImg, contact800),
-  header: { src: headerImg, width: 700, height: 104 },
+  header: { src: headerImg, width: 655, height: 87 },
   projects: banner(projectsImg, projects800),
   services: banner(servicesImg, services800),
 }
