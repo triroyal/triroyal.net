@@ -23,7 +23,7 @@ const banner = (src, small) => ({
 const imageMap = {
   about: banner(aboutImg, about800),
   contact: banner(contactImg, contact800),
-  header: { src: headerImg, width: 700, height: 104 },
+  header: { src: headerImg, width: 655, height: 87 },
   projects: banner(projectsImg, projects800),
   services: banner(servicesImg, services800),
 }
